@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ImageBarcodeScanner } from "./components/BarcodeScanner";
+import { ImageBarcodeScanner } from "../screen/components/BarcodeScanner";
 
 export default function PackingPage() {
   const [lastCode, setLastCode] = useState<string | null>(null);
